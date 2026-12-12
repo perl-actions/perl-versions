@@ -53,13 +53,13 @@ Available targets:
 
 | Target | Description | Versions |
 |--------|-------------|----------|
-| `perl` | Official [Perl Docker images](https://hub.docker.com/_/perl) (any base) | 5.8 — 5.42 + devel |
+| `perl` | Official [Perl Docker images](https://hub.docker.com/_/perl) (any base) | 5.8 — 5.44 + devel |
 | `perl-tester` | [perl-tester Docker images](https://github.com/Perl/docker-perl-tester) with pre-installed testing tools | 5.8 — 5.44 + devel |
 | `perl-buster` | Official Perl Docker images on Debian 10 (Buster) | 5.8 — 5.40 |
-| `perl-bullseye` | Official Perl Docker images on Debian 11 (Bullseye) | 5.30 — 5.42 |
-| `perl-bookworm` | Official Perl Docker images on Debian 12 (Bookworm) | 5.36 — 5.42 |
-| `perl-trixie` | Official Perl Docker images on Debian 13 (Trixie) | 5.38 — 5.42 |
-| `macos` | macOS native Perl builds | 5.8 — 5.42 + devel |
+| `perl-bullseye` | Official Perl Docker images on Debian 11 (Bullseye) | 5.30 — 5.44 |
+| `perl-bookworm` | Official Perl Docker images on Debian 12 (Bookworm) | 5.36 — 5.44 |
+| `perl-trixie` | Official Perl Docker images on Debian 13 (Trixie) | 5.38 — 5.44 |
+| `macos` | macOS native Perl builds | 5.8 — 5.44 + devel |
 | `windows-strawberry` | [Strawberry Perl](https://strawberryperl.com/) for Windows | 5.14 — 5.42 |
 
 Notes:
