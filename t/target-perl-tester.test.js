@@ -15,9 +15,10 @@ describe ('perl_versions () target=perl-tester', () => {
         expect (result).toEqual (explicit);
     });
 
-    test ('includes 5.42', () => {
+    test ('includes 5.44', () => {
         const result = act ({ since_perl: '5.40' });
         expect (result).toContain ('5.40');
         expect (result).toContain ('5.42');
+        expect (result).toContain ('5.44');
     });
 });

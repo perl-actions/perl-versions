@@ -54,7 +54,7 @@ Available targets:
 | Target | Description | Versions |
 |--------|-------------|----------|
 | `perl` | Official [Perl Docker images](https://hub.docker.com/_/perl) (any base) | 5.8 — 5.42 + devel |
-| `perl-tester` | [perl-tester Docker images](https://github.com/Perl/docker-perl-tester) with pre-installed testing tools | 5.8 — 5.42 + devel |
+| `perl-tester` | [perl-tester Docker images](https://github.com/Perl/docker-perl-tester) with pre-installed testing tools | 5.8 — 5.44 + devel |
 | `perl-buster` | Official Perl Docker images on Debian 10 (Buster) | 5.8 — 5.40 |
 | `perl-bullseye` | Official Perl Docker images on Debian 11 (Bullseye) | 5.30 — 5.42 |
 | `perl-bookworm` | Official Perl Docker images on Debian 12 (Bookworm) | 5.36 — 5.42 |
